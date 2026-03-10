@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examen Javascript</title>
+    <style>
+      .border-div {
+        border: solid 1px #333;
+        width: 100px;
+        height: 100px;
+      }
+      .div-exterior {
+        width: 1750px;
+        height: 750px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .fondo-negro {
+        background-color: black;
+        color: white;
+      }
+      .fondo-rojo {
+        background-color: red;
+        color: white;
+      }
+      .fondo-blue {
+        background-color: blue;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="div-exterior">
+      <div>
+        <input
+          id="color"
+          type="text"
+          placeholder="Escriu rojo, azul o deixa buit"
+        />
+        <button id="btn">Enviar</button>
+        <div id="caja" class="border-div"></div>
+      </div>
+    </div>
+    <script>
+        let input = document.querySelector("#color")
+        let button = document.querySelector("#btn")
+        let div = document.querySelector("#caja")
+        function Escriu() {
+            if (input.value = ("rojo")) {
+                div.classList.add("fondo-rojo")
+                div.classList.remove("fondo-blue")
+                div.classList.remove("fondo-negro")
+            }
+            if (input.value = ("blue")) {
+                div.classList.add("fondo-blue")
+                div.classList.remove("fondo-negro")
+                div.classList.remove("fondo-rojo")
+            }
+             if (input.value = ("")) {
+                div.classList.add("fondo-negro")
+                div.classList.remove("fondo-blue")
+                div.classList.remove("fondo-rojo")
+            }
+            div.innerHTML.value
+        }
+        button.addEventListener("click", Escriu)
+    </script>
+  </body>
+</html>
